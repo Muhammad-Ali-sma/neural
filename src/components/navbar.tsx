@@ -22,7 +22,7 @@ const Navbar = () => {
                         key={item.name}
                         className={
                             clsx(
-                                "text-white px-4 py-1.5",
+                                "text-white px-4 py-1.5 hover:bg-white/5",
                                 pathname === item.href && "rounded-xs bg-white/5"
                             )
                         }
@@ -46,7 +46,7 @@ const Navbar = () => {
                 aria-label='Toggle menu'
                 icon={open ? <RiCloseFill size={20} /> : <RiMenu3Fill size={20} />}
             />
-            
+
             {/* Mobile Menu */}
             <div
                 className={
@@ -63,8 +63,8 @@ const Navbar = () => {
                         <Link
                             key={item.name}
                             className={clsx(
-                                "text-white px-4 py-2",
-                                item.name === 'Home' && "rounded-xs bg-white/5"
+                                "text-white px-4 py-2 hover:bg-white/5",
+                                pathname === item.href && "rounded-xs bg-white/5"
                             )}
                             href={item.href}
                         >
