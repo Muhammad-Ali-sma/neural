@@ -14,7 +14,7 @@ const Hero = () => {
         </div>
 
         <div className='flex flex-col items-center gap-7 text-center'>
-          <h1 className='text-4xl md:text-7xl'>Découvrez le Futur des<br />Casques Immersifs</h1>
+          <h1 className='text-4xl sm:text-[40px] md:text-7xl'>Découvrez le Futur des<br />Casques Immersifs</h1>
           <p className='text-white/60 max-w-[370px]'>Une technologie pensée pour effacer la frontière entre le monde physique et le monde numérique.</p>
         </div>
 
